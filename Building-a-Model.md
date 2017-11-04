@@ -45,3 +45,13 @@ Nodal loads can be added as follows:
 This added a nodal load to node "N1". The load is 5 in the X direction, 3 in the Y direction and a moment of -30 has been applied.
 
 ## Adding Member Loads to the Finite Element Model
+Both point loads and distributed loads can be added to members:
+
+    myFrame.AddMemberPointLoad("M1", 10, 3, Transverse)
+    myFrame.AddMemberDistLoad("M1", 50, 75, 2, 6, Axial)
+
+Here a transverse point load of 10 has been added to member "M1" at a distance of 3 from the start of the member. A linear distributed axial load that varies from 50 to 75 has been applied over the member between a distance of 2 to 6 from the start of the member. Alternatively, we can substitute values of -1 for the start and ending points of the load, and the program will auto-calculate start and end points for the load based on the length of the member:
+
+    myFrame.AddMemberDistLoad("M1", 50, 75, -1, -1 Axial)
+
+The important thing to remember here is that these loads are defined relative to the member's local axis, rather that the global structure axis. Typical beam sign convention has been used for each element, with positive loads acting downward on the element.
