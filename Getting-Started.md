@@ -44,3 +44,19 @@ Supports can be added as follows:
     myFrame.EditSupport("N2", False, True, True)
 
 This added a support to node "N1" in the X and Y directions, The rotation about the Z axis has been left free. For node "N2" a support has been added in the Y direction, and rotation about the Z axis has been restrained.
+
+## Editing Member End Releases
+End releases can be used to model hinges at each end of a member:
+
+    myFrame.EditEndReleases("M1", True, False)
+
+This code added an end release to the start of the member, and left the end of the member fixed.
+
+## Adding Nodal Loads to the Finite Element Model
+Nodal loads can be added as follows:
+
+    myFrame.AddNodeLoad("N1", 5, 3 -30)
+
+This added a nodal load to node "N1". The load is 5 in the X direction, 3 in the Y direction and a moment of -30 has been applied.
+
+## Adding Member Loads to the Finite Element Model
