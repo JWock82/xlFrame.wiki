@@ -1,6 +1,3 @@
-# xlFrame
-A free VBA library to make structural analysis easy in Microsoft Excel.
-
 # Welcome to the xlFrame wiki!
 
 ## Introduction
