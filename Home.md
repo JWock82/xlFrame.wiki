@@ -5,7 +5,7 @@ This project gives you the ability to perform 2D structural analysis on frame, t
 
 xlFrame allows for quick development of structural engineering spreadsheets that solve indeterminate structures. It was developed by a licensed professional structural engineer.
 
-xlFrame has been tested against many textbook problems, and the code has been reviewed several times to debug and simplify it. It is generally very robust. That said, there are no guarantees with any software and there could still be hidden bugs. It is provided "As-is".
+xlFrame has been tested against many textbook problems, and the code has been reviewed several times to debug and simplify it. It is generally very robust and believed to be correct. That said, there are no guarantees with any software and there could still be hidden bugs. It is provided "As-is".
 
 ## Documentation
 For detailed documentation on how to get going, please read through the other pages in the wiki.
