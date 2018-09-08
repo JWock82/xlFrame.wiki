@@ -3,9 +3,9 @@
 ## Introduction
 This project gives you the ability to perform 2D structural analysis on frame, truss, and beam structures using Visual Basic for Applications within Microsoft Excel. xlFrame uses the direct stiffness method to analyze structures.
 
-xlFrame was designed by a practicing licensed structural engineer (SE) with over 10 years of design experience. It was designed to meet the demand of real world structural analysis problems. It allows for quick development of structural engineering spreadsheets that solve indeterminate structures.
+xlFrame allows for quick development of structural engineering spreadsheets that solve indeterminate structures. It was developed by a licensed professional structural engineer as a hobby.
 
-xlFrame has been thoroughly tested against many textbook problems, and the code has been reviewed again and again to debug and simplify it. It is generally very robust. That said, there are no guarantees with any software, and it is provided "As-is".
+xlFrame has been tested against many textbook problems, and the code has been reviewed several times to debug and simplify it. It is generally very robust. That said, there are no guarantees with any software and there could still be hidden bugs. It is provided "As-is".
 
 ## Documentation
 For detailed documentation on how to get going, please read through the other pages in the wiki.
